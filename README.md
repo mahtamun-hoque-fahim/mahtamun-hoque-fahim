@@ -29,6 +29,7 @@ Since I nurtured a business mindset, I care deeply about the craft on both sides
 When I'm not pushing pixels or writing TypeScript, I'm probably thinking about making something unnecessarily polished.
 
 ---
+<!--
 
 ## Stack
 
@@ -44,6 +45,7 @@ const stack = {
 }
 ```
 
+
 ---
 
 ## Selected Projects
@@ -57,6 +59,7 @@ const stack = {
 | **[OneFormify](https://github.com/mahtamun-hoque-fahim/oneformify)** | Create beautiful forms and share and store data| Next.js · Clerk · Neon · Drizzle|
 
 ---
+-->
 
 <div align="center">
 
