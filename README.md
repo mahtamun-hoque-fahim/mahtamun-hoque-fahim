@@ -1,5 +1,4 @@
-<!-- <div align="center">
-
+<!-- 
 ```
 ███╗   ███╗ █████╗ ██╗  ██╗████████╗ █████╗ ███╗   ███╗██╗   ██╗███╗   ██╗
 ████╗ ████║██╔══██╗██║  ██║╚══██╔══╝██╔══██╗████╗ ████║██║   ██║████╗  ██║
@@ -11,12 +10,8 @@
 
 ### Full-Stack Developer · Designer
 -->
-*Building at the intersection of aesthetics and engineering — from Bangladesh*
 
-[![Personal Site](https://img.shields.io/badge/Site-mahtamunhoquefahim.vercel.app-41faaa?style=flat-square&labelColor=222222)](https://mahtamunhoquefahim.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mahtamun--hoque--fahim-41faaa?style=flat-square&labelColor=222222)](https://linkedin.com/in/mahtamun-hoque-fahim)
 
-</div>
 
 ---
 
@@ -66,7 +61,6 @@ const stack = {
   *Available for freelance — design, development, or both.*
 </br>
 
-
-[![Personal Site](https://img.shields.io/badge/Site-mahtamunhoquefahim.vercel.app-222222?style=flat-square&labelColor=41faaa)](https://mahtamunhoquefahim.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mahtamun--hoque--fahim-222222?style=flat-square&labelColor=41faaa)](https://linkedin.com/in/mahtamun-hoque-fahim) [![Personal Site](https://img.shields.io/badge/Site-mahtamunfahim.vercel.app-222222?style=flat-square&labelColor=41faaa)](https://mahtamunhoquefahim.vercel.app)
 </div>
 
