@@ -11,19 +11,19 @@
 ### Full-Stack Developer · Designer
 -->
 
-
-
 ---
 
 ## About
 
-I am **MAHTAMUN** ; crossbread developer-designer, providing business centric solutions. 
-My specialty is to create functional platforms for digital products to live in. 
-Since I nurtured a business mindset, I care deeply about the craft on both sides: the visual precision of design and the engineering discipline to catch clients mind and bring attention to product as If they wanted it.
+I am **MAHTAMUN** ; crossbread developer-designer, providing business centric solutions.<br>
+My specialty is to create functional platforms for digital products to live in and procrastinate about small solutions that we need in our daily life.
+
+I nurtured a business mindset, and since I think deeply about the craft on visual precision ,engineering and bringing sales, I care about the product  as If the wanted it.
 
 When I'm not pushing pixels or writing TypeScript, I'm probably thinking about making something unnecessarily polished.
 
 ---
+
 <!--
 
 ## Stack
@@ -58,7 +58,7 @@ const stack = {
 
 <div align="center">
 
-  *Available for freelance — design, development, or both.*
+  *Available to design,develop or work full time with AI/Saas/Company.*
 </br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mahtamun--hoque--fahim-41faaa?style=flat-square&labelColor=222222)](https://linkedin.com/in/mahtamun-hoque-fahim)    [![Personal Site](https://img.shields.io/badge/Site-mahtamunfahim.vercel.app-41faaa?style=flat-square&labelColor=222222)](https://mahtamunfahim.vercel.app)
