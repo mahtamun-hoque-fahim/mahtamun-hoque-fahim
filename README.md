@@ -1,17 +1,17 @@
-## About
+# About
 
-I'm **Mahtamun**, a Design Engineer building business-focused products across AI, SaaS, and the web. I design and ship the whole thing: interface, code, and the details most people skip.
+I'm **Mahtamun**, a Design Engineer building business-focused products across AI, SaaS, and the web. I design and ship the whole thing: visuals, the solution, and the tiniest details most engineers skip in the name of coding.
 
-My work spans Android, hybrid web platforms, even desktop tools. I care about visual precision, clean engineering, and products that actually sell, and I treat every project as if it were my own.
+I build Android apps, hybrid web platforms, even desktop tools to solve daily life problems.I nurtured a business centric mindset,that's why I care about visual precision, clean architecture, and selling solutions that actually attracts people.
 
 <br/>
 
-When I'm not pushing pixels or writing scripts for automation, I'm probably polishing something that's already good enough. <br/>
-I'm an open-source enthusiast, and have a heart of buying coffee for devs.
+When I'm not pushing pixels or writing scripts for automation,probably I'm polishing something that's already good enough. <br/>
+As an open-source enthusiast, I have a heart of buying coffee for devs.
 
 ---
 
-<p align="center"><em>Open to full-time roles at AI /SaaS companies, and to freelance development work.</em></p>
+<p align="center"><em>Open to full-time roles at AI /SaaS companies for hybrid development work.</em></p>
 
 <p align="center">
   <a href="https://linkedin.com/in/mahtamun-hoque-fahim"><img src="https://img.shields.io/badge/LinkedIn-mahtamun--hoque--fahim-3dffa0?style=flat&labelColor=222222" alt="LinkedIn"></a>
