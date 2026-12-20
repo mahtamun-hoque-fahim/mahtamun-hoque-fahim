@@ -3,7 +3,8 @@
 I'm **Mahtamun**, a Design Engineer building business-focused products across AI, SaaS, and the web. 
 I design and ship the whole thing: visuals, the solution, and the tiniest details most engineers skip in the name of coding.
 
-I build Android apps, hybrid web platforms, even desktop tools to solve daily life problems.<br/>
+I've built solutions based on problems pushed me around.
+Android apps, cross-platform web apps, even desktop tools to solve daily life problems.<br/>
 Since I've nurtured a business centric mindset, I care about visual precision, clean architecture, and selling solutions that actually attracts people.
 
 <br/>
